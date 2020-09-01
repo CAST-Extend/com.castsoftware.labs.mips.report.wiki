@@ -102,7 +102,7 @@ After snapshot, Report will be generated in the LISA folder.
 End application run:
 ![AFTERSNAPSHOT](https://github.com/CAST-Extend/com.castsoftware.labs.mips.report/blob/master/After_Snapshot.png)
 
-A report is created in CAST LISA folder with name "Missing_mainframe_sources_report%Y%m%d_%H%M%S.xlsx".
+A report is created in CAST LISA folder with name "appname_MIPS_VIOLATIONS_%Y%m%d_%H%M%S.xlsx".
 
 ![SampleReport](https://github.com/CAST-Extend/com.castsoftware.labs.mips.report/blob/master/MIPS%20Sample%20report.png)
 
