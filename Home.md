@@ -34,9 +34,7 @@ If your application consists of Mainframe(/Cobol) use this extension generate ex
 
 
 
-Prerequisite:
-
-Install com.castsoftware.mips-redux-index extension
+Prerequisite: Install com.castsoftware.mips-redux-index extension
 Use Cases of Extension:
 - 
 During the initial analysis iteration in order to help detect incomplete Source code delivery. Once identified by the extension, the missing objects are supposed to be replaced with the actual database artifacts by completing the DB code delivery and then rerunning the analysis.
