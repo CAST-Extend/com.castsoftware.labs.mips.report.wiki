@@ -99,7 +99,7 @@ After snapshot, Report will be generated in the LISA folder.
 
 <a name="expect"></a>
 # What results can you expect?
-End application run:
+After Snapshot run:
 ![AFTERSNAPSHOT](https://github.com/CAST-Extend/com.castsoftware.labs.mips.report/blob/master/After_Snapshot.png)
 
 A report is created in CAST LISA folder with name "appname_MIPS_VIOLATIONS_%Y%m%d_%H%M%S.xlsx".
