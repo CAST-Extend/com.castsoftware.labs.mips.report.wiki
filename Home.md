@@ -103,7 +103,7 @@ After snapshot, Report will be generated in the LISA folder.
 <a name="expect"></a>
 # What results can you expect?
 End application run:
-![AFTERSNAPSHOT](https://github.com/CAST-Extend/com.castsoftware.uc.checkanalysiscompleteness/blob/master/report.png)
+![AFTERSNAPSHOT](https://github.com/CAST-Extend/com.castsoftware.labs.mips.report/blob/master/After_Snapshot.png)
 
 A report is created in CAST LISA folder with name "Missing_mainframe_sources_report%Y%m%d_%H%M%S.xlsx".
 
