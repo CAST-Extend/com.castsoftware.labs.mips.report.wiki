@@ -107,7 +107,7 @@ End application run:
 
 A report is created in CAST LISA folder with name "Missing_mainframe_sources_report%Y%m%d_%H%M%S.xlsx".
 
-![SampleReport](https://github.com/CAST-Extend/com.castsoftware.mainframe.missing.sources/blob/master/Report_Sample.png)
+![SampleReport](https://github.com/CAST-Extend/com.castsoftware.labs.mips.report/blob/master/MIPS%20Sample%20report.png)
 
 After analysis, "Application_Name_MIPS_VIOLATIONS_%Y%m%d_%H%M%S.xlsx" file will available in execute tab in CMS.
 
