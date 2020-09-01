@@ -34,10 +34,7 @@ If your application consists of Mainframe(/Cobol) use this extension generate ex
 
 Use Cases of Extension:
 - 
-During the initial analysis iteration in order to help detect incomplete Source code delivery. Once identified by the extension, the missing objects are supposed to be replaced with the actual database artifacts by completing the DB code delivery and then rerunning the analysis.
-
-1)	It increases the quality of the analysis and reduce the risk of the incomplete analysis.
-2)	It is harmless (in this v1.0.0) : KB is untouched
+Generate MIPS Violations report.
 
 <a name="aipcompatibility"></a>
 # CAST AIP versions compatibility
