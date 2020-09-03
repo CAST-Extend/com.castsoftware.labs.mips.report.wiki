@@ -39,7 +39,7 @@ Generate MIPS Violations report.
 <a name="aipcompatibility"></a>
 # CAST AIP versions compatibility
 
-This extension is compatible with all AIP versions from 8.3.0, and will be also in future versions.
+This extension is compatible with all AIP versions from 8.3.21, and will be also in future versions.
 It has been tested with:    
 - CAST AIP 8.3.23
 
@@ -85,6 +85,8 @@ Simply right click the "combined group" schema and then select Manage Extensions
   * Click to Proceed to start the installation
   * On completion of the CAST schema installation process, your chosen extensions will also have been installed
 
+With Console, just INCLUDE the extension from the Available tab
+
 
 <a name="preparation"></a>
 ## Source preparation and analysis configuration instructions
@@ -107,6 +109,7 @@ A report is created in CAST LISA folder with name "appname_MIPS_VIOLATIONS_%Y%m%
 ![SampleReport](https://github.com/CAST-Extend/com.castsoftware.labs.mips.report/blob/master/MIPS%20Sample%20report.png)
 
 After analysis, "Application_Name_MIPS_VIOLATIONS_%Y%m%d_%H%M%S.xlsx" file will available in execute tab in CMS.
+Same is available in Console too.
 
 Report consists of following columns:
 1. Metric ID
