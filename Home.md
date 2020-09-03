@@ -30,7 +30,7 @@ This is an extension for generating MIPS report for Mainframe(/cobol) applicatio
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-If your application consists of Mainframe(/Cobol) use this extension generate excel report comprising the MIPS violations. Prequisite: Install com.castsoftware.mips-redux-index extension.
+If your application consists of Mainframe(/Cobol) use this extension to generate excel report comprising the MIPS violations. Prerequisite: Install com.castsoftware.mips-redux-index extension.
 
 Use Cases of Extension:
 - 
