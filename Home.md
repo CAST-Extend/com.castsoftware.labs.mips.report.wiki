@@ -112,6 +112,8 @@ A report is created in CAST LISA folder with name "appname_MIPS_VIOLATIONS_%Y%m%
 After analysis, "Application_Name_MIPS_VIOLATIONS_%Y%m%d_%H%M%S.xlsx" file will available in execute tab in CMS.
 Same is available in Console too.
 
+![SampleReport1](https://github.com/CAST-Extend/com.castsoftware.labs.mips.report/assets/43200244/9ad3a834-da91-4a41-acac-a3ba2a01a3af")
+
 Report consists of following columns:
 1. Metric ID
 2. MIPS Category
