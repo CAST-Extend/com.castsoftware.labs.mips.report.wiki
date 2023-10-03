@@ -41,7 +41,7 @@ Generate MIPS Violations report.
 
 This extension is compatible with all AIP versions from 8.3.21, and will be also in future versions.
 It has been tested with:    
-- CAST AIP 8.3.23
+- CAST AIP 8.3.53
 
 <a name="supporteddbms"></a>
 # Supported DBMS servers
